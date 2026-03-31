@@ -1,0 +1,343 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400&display=swap');
+
+body {
+  background: linear-gradient(135deg, #6e8efb, #a777e3, #f66d9b);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  background-attachment: fixed;
+}
+
+@keyframes gradientBG {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.navbar-brand {
+  height: 38.86px;
+  font-family: 'Montserrat', sans-serif;
+  font-style: normal;
+  font-weight: 300;
+  font-size: 30px;
+  display: flex;
+  align-items: center;
+  color: #FFFFFF;
+}
+
+.navbar {
+  background: rgba(10, 8, 8, 0.8);
+  backdrop-filter: blur(10px);
+}
+
+span {
+  color: #FFFFFF;
+  font-family: 'Montserrat', sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 38.86px;
+}
+
+.bi-arrow-down-circle {
+  color: #4CAF50;
+  font-size: 30px;
+}
+
+.bi-arrow-up-circle {
+  font-size: 30px;
+  color: #FFC107;
+}
+
+.box {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(84, 84, 84, 0.6);
+  border-radius: 23px;
+  color: #FFFFFF;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 300;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+@media only screen and (min-width: 992px) {
+  .container {
+    width: calc(7/12*100%);
+  }
+}
+
+.btn-primary, .btn-primary:hover, .btn-primary:disabled, .btn-primary:focus {
+  background-color: #ff6b6b;
+  border-color: #ff6b6b;
+  transition: all 0.6s ease;
+}
+
+.btn-primary:hover {
+  background-color: #ff8787;
+  border-color: #ff8787;
+}
+
+@media screen and (max-width: 500px) {
+  button#Send {
+    margin-top: 10px;
+    margin-left: 0% !important;
+    width: 100%;
+    border-radius: 0.25rem;
+  }
+}
+
+.form-control, .form-control:focus, .form-control:disabled {
+  color: #FFFFFF;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.file-drop-area {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex-grow: 1;
+  max-width: 100%;
+  padding: 25px;
+  border: 2px dashed rgba(255, 255, 255, 0.4);
+  border-radius: 8px;
+  transition: 0.6s;
+}
+
+.is-active {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.fake-btn {
+  flex-shrink: 0;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+  padding: 8px 15px;
+  margin-right: 10px;
+  font-size: 12px;
+  text-transform: uppercase;
+  transition: all 0.6s ease;
+}
+
+.fake-btn:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.file-msg {
+  font-size: small;
+  font-weight: 300;
+  line-height: 1.4;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.file-input {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 100%;
+  cursor: pointer;
+  opacity: 0;
+}
+
+.file-input:focus {
+  outline: none;
+}
+
+.input-group {
+  justify-content: space-around;
+}
+
+progress {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 3px;
+}
+
+progress[value]::-webkit-progress-bar {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 3px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25) inset;
+}
+
+progress[value]::-webkit-progress-value {
+  background-color: #4CAF50;
+  border-radius: 3px;
+}
+
+.full-screen-modal {
+  background-color: rgba(0, 0, 0, 0.5);
+  height: 92vh;
+  display: flex;
+  align-items: center;
+  backdrop-filter: blur(8px) saturate(180%);
+  justify-content: center;
+}
+
+.custom-modal {
+  padding: 20px;
+  width: 30%;
+  background-color: rgba(43, 42, 42, 0.9);
+  color: white;
+  border-radius: 10px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  margin-bottom: 100px;
+}
+
+.custom-modal > p {
+  align-items: center;
+  justify-content: center;
+  margin: 15px 0px;
+}
+
+.deny,
+.accept {
+  width: 30%;
+  border-radius: 10px;
+  border: none;
+  margin: 5px;
+  padding: 10px;
+  color: white;
+  cursor: pointer;
+  transition: all 0.6s ease;
+}
+
+.accept {
+  background-color: #4CAF50;
+}
+
+.accept:hover {
+  background-color: #45a049;
+}
+
+.deny {
+  background-color: #f44336;
+}
+
+.deny:hover {
+  background-color: #da190b;
+}
+
+.button {
+  display: flex;
+  flex-direction: row-reverse;
+}
+
+#custom-nav, 
+#custom-nav p, 
+.iconic, 
+.down-uplo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.recipent {
+  display: flex;
+  flex: 1;
+  align-items: center;
+}
+
+.whole-body {
+  border-radius: 10px;
+}
+
+
+#Recipient {
+  background-color: #040805; 
+  color: #000000; 
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: all 0.6s ease;
+}
+
+#Recipient:hover, #Recipient:focus {
+  background-color: #e8e9e8; 
+  box-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+}
+
+@media only screen and (max-width: 1000px) {
+  .button {
+    justify-content: center;
+    align-items: center;
+  }
+  .accept, .deny {
+    width: 50%;
+  }
+  .custom-modal {
+    width: 90%;
+  }
+}
+
+@media only screen and (max-width: 500px) {
+  .custom-nav {
+    justify-content: space-between !important;
+    font-size: medium;
+  }
+  #custom-nav i {
+    font-size: 80%;
+  }
+  .custom-nav span {
+    font-size: medium;
+    margin: 0px !important;
+  }
+  #custom-title {
+    font-size: 100%;
+    margin: 0px !important;
+  }
+  #head-place {
+    display: flex;
+  }
+  .head-place {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .recipent {
+    margin: 5px 5px 10px 0px;
+    width: 100%;
+  }
+  #Recipient {
+    width: 80% !important;
+    margin-bottom: 10px; 
+  }
+  #Connect {
+    width: 100%;
+    border-radius: 0.25rem;
+    margin-left: 0 !important;
+    margin-right: 5px;
+  }
+  .file-msg {
+    display: none;
+  }
+  .internal {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  #custom-title {
+    font-size: 2rem;
+  }
+  #custom-nav {
+    flex-direction: column;
+  }
+  .icons {
+    font-size: 22px !important;
+  }
+}
